@@ -16,7 +16,7 @@ USER_AGENT = "mascot-illustration-lora/0.1 (open-data dataset collector)"
 IIPROPS = "url|size|mime|mediatype|extmetadata"
 THUMB_WIDTH = 768
 REQUEST_DELAY_S = 0.5
-MAX_RETRIES = 4
+MAX_RETRIES = 7
 
 _TAG_RE = re.compile(r"<[^>]+>")
 _SPACE_RE = re.compile(r"\s+")
@@ -89,7 +89,7 @@ def _get_json(params: dict) -> dict:
         except urllib.error.URLError:
             if attempt == MAX_RETRIES - 1:
                 raise
-        time.sleep(2 ** (attempt + 1))
+        time.sleep(min(60, 2 ** (attempt + 2)))
     raise RuntimeError("unreachable")
 
 
@@ -129,5 +129,5 @@ def download_bytes(url: str, max_bytes: int) -> bytes:
         except urllib.error.HTTPError as exc:
             if exc.code not in (429, 500, 502, 503, 504) or attempt == MAX_RETRIES - 1:
                 raise
-        time.sleep(2 ** (attempt + 1))
+        time.sleep(min(60, 2 ** (attempt + 2)))
     raise RuntimeError("unreachable")

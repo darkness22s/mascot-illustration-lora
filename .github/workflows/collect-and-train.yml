@@ -22,6 +22,10 @@ on:
         type: boolean
         required: false
         default: true
+      clip_threshold:
+        description: "Minimum CLIP P(mascot/character) to keep an image (0.5 tuned on the first 2395-image pool)"
+        required: false
+        default: "0.5"
       max_steps:
         description: "Max LoRA training steps"
         required: false
@@ -126,10 +130,26 @@ jobs:
             --blocklist configs/blocklist_pageids.txt $EXTRA
           { echo '### Dataset'; echo '```json'; cat build/dataset/dataset_info.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Install CPU PyTorch and transformers (CLIP quality filter)
+        run: |
+          pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers==4.46.3
+
+      - name: Score images with CLIP
+        run: |
+          python -m mascot_lora.clip_filter score             --dataset build/dataset --scores build/clip_scores.jsonl --batch-size 32
+
+      - name: Keep mascot-like images only
+        env:
+          CLIP_THRESHOLD: ${{ inputs.clip_threshold || '0.5' }}
+        run: |
+          python -m mascot_lora.clip_filter filter             --dataset build/dataset --scores build/clip_scores.jsonl             --out build/dataset_final --threshold "$CLIP_THRESHOLD"
+          { echo '### Dataset after CLIP filter'; echo '```json'; cat build/dataset_final/dataset_info.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
       - uses: actions/upload-artifact@v4
         with:
           name: dataset
-          path: build/dataset
+          path: build/dataset_final
           retention-days: 7
 
   train:

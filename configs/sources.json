@@ -2,6 +2,216 @@
   "_comment": "Wikimedia Commons search queries, distributed round-robin across matrix shards. Filtering (licenses, subject, size) happens in mascot_lora/licenses.py and mascot_lora/filters.py.",
   "sources": [
     {
+      "type": "category",
+      "query": "Category:Mascots",
+      "max_candidates": 600
+    },
+    {
+      "type": "category",
+      "query": "Category:Anthropomorphic animals",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon snail",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon whale",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon hedgehog",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon monkey",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon chicken",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon duck",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon horse",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon wolf",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon squirrel",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon panda",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon koala",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon raccoon",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon beaver",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon moose",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon dolphin",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon shark",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon crab",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon octopus",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon ladybug",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon butterfly",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon spider",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon ant",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon snowman",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon cactus character",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon mushroom character",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon carrot character",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon robot mascot",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon alien character",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon wizard character",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon knight character",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon pirate character",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon astronaut character",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon ninja character",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon pumpkin character",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon bat character",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon unicorn",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon cow",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon sheep",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon goat",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon zombie character",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon hamster",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon otter",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon seal",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon sloth",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon giraffe",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon hippo",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon crocodile",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon parrot",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon bunny",
+      "max_candidates": 600
+    },
+    {
+      "query": "filetype:drawing cartoon kitten",
+      "max_candidates": 600
+    },
+    {
       "query": "filetype:drawing mascot",
       "max_candidates": 600
     },

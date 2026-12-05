@@ -19,7 +19,7 @@ from collections import Counter
 from pathlib import Path
 
 from .captions import build_caption
-from .commons import REQUEST_DELAY_S, download_bytes, parse_page, search_pages
+from .commons import REQUEST_DELAY_S, category_pages, download_bytes, parse_page, search_pages
 from .filters import is_excluded_subject, is_illustration
 from .images import content_id, process_image
 from .licenses import check_license
@@ -53,7 +53,10 @@ def collect_shard(
                 limit = int(source.get("max_candidates", 250))
             print(f"[collect] source={source['query']!r} limit={limit}", file=sys.stderr)
             try:
-                pages = search_pages(source["query"], limit)
+                if source.get("type") == "category":
+                    pages = category_pages(source["query"], limit)
+                else:
+                    pages = search_pages(source["query"], limit)
             except Exception as exc:  # network failure on one source should not kill the shard
                 print(f"[collect] search failed: {exc}", file=sys.stderr)
                 stats["search-failed"] += 1

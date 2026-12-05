@@ -117,6 +117,30 @@ def search_pages(search_text: str, max_results: int) -> list[dict]:
     return pages[:max_results]
 
 
+def category_pages(category: str, max_results: int) -> list[dict]:
+    """Return up to max_results file pages (with imageinfo) directly in a Commons category."""
+    base = {
+        "action": "query",
+        "generator": "categorymembers",
+        "gcmtitle": category,
+        "gcmtype": "file",
+        "gcmlimit": "50",
+        "prop": "imageinfo",
+        "iiprop": IIPROPS,
+        "iiurlwidth": str(THUMB_WIDTH),
+    }
+    pages: list[dict] = []
+    cont: dict = {}
+    while len(pages) < max_results:
+        data = _get_json({**base, **cont})
+        pages.extend(data.get("query", {}).get("pages", []))
+        if "continue" not in data:
+            break
+        cont = data["continue"]
+        time.sleep(REQUEST_DELAY_S)
+    return pages[:max_results]
+
+
 def download_bytes(url: str, max_bytes: int) -> bytes:
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     for attempt in range(MAX_RETRIES):

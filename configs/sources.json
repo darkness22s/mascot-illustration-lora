@@ -1,19 +1,117 @@
 {
   "_comment": "Wikimedia Commons search queries, distributed round-robin across matrix shards. Filtering (licenses, subject, size) happens in mascot_lora/licenses.py and mascot_lora/filters.py.",
   "sources": [
-    {"query": "filetype:drawing mascot", "max_candidates": 300},
-    {"query": "filetype:drawing cartoon mascot character", "max_candidates": 300},
-    {"query": "filetype:drawing anthropomorphic animal character", "max_candidates": 300},
-    {"query": "filetype:drawing cute character illustration", "max_candidates": 300},
-    {"query": "filetype:drawing chibi character", "max_candidates": 300},
-    {"query": "filetype:drawing robot character cartoon", "max_candidates": 300},
-    {"query": "filetype:drawing animal mascot vector", "max_candidates": 300},
-    {"query": "filetype:drawing cartoon bird character", "max_candidates": 300},
-    {"query": "filetype:drawing cartoon fox character", "max_candidates": 300},
-    {"query": "filetype:drawing cartoon bear character", "max_candidates": 300},
-    {"query": "mascot character digital illustration", "max_candidates": 300},
-    {"query": "cute mascot digital art", "max_candidates": 300},
-    {"query": "chibi character digital illustration", "max_candidates": 300},
-    {"query": "cartoon animal mascot illustration", "max_candidates": 300}
+    {
+      "query": "filetype:drawing mascot",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing cartoon mascot character",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing anthropomorphic animal character",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing cute character illustration",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing chibi character",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing robot character cartoon",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing animal mascot vector",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing cartoon bird character",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing cartoon fox character",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing cartoon bear character",
+      "max_candidates": 400
+    },
+    {
+      "query": "mascot character digital illustration",
+      "max_candidates": 400
+    },
+    {
+      "query": "cute mascot digital art",
+      "max_candidates": 400
+    },
+    {
+      "query": "chibi character digital illustration",
+      "max_candidates": 400
+    },
+    {
+      "query": "cartoon animal mascot illustration",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing cartoon character",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing cute animal illustration",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing cartoon cat character",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing cartoon dog character",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing cartoon dinosaur character",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing cartoon monster character",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing cartoon penguin character",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing cartoon rabbit character",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing cartoon owl character",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing kawaii character",
+      "max_candidates": 400
+    },
+    {
+      "query": "filetype:drawing vector character design",
+      "max_candidates": 400
+    },
+    {
+      "query": "cute robot mascot digital art",
+      "max_candidates": 400
+    },
+    {
+      "query": "illustrated animal mascot digital painting",
+      "max_candidates": 400
+    },
+    {
+      "query": "mascot digital illustration vector character",
+      "max_candidates": 400
+    }
   ]
 }

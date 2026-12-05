@@ -1,0 +1,5 @@
+# Commons page IDs to exclude from the merged dataset, one per line.
+# Add IDs here after manual review (e.g. misattributed licenses, trademarked
+# team mascots, real people, or anything you do not want in training data).
+# Lines starting with # are comments.
+7502451  # File:SPFC mascot - 02.svg — sports-team mascot (trademark-heavy); keyword filter missed it

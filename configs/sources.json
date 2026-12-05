@@ -1,0 +1,19 @@
+{
+  "_comment": "Wikimedia Commons search queries, distributed round-robin across matrix shards. Filtering (licenses, subject, size) happens in mascot_lora/licenses.py and mascot_lora/filters.py.",
+  "sources": [
+    {"query": "filetype:drawing mascot", "max_candidates": 300},
+    {"query": "filetype:drawing cartoon mascot character", "max_candidates": 300},
+    {"query": "filetype:drawing anthropomorphic animal character", "max_candidates": 300},
+    {"query": "filetype:drawing cute character illustration", "max_candidates": 300},
+    {"query": "filetype:drawing chibi character", "max_candidates": 300},
+    {"query": "filetype:drawing robot character cartoon", "max_candidates": 300},
+    {"query": "filetype:drawing animal mascot vector", "max_candidates": 300},
+    {"query": "filetype:drawing cartoon bird character", "max_candidates": 300},
+    {"query": "filetype:drawing cartoon fox character", "max_candidates": 300},
+    {"query": "filetype:drawing cartoon bear character", "max_candidates": 300},
+    {"query": "mascot character digital illustration", "max_candidates": 300},
+    {"query": "cute mascot digital art", "max_candidates": 300},
+    {"query": "chibi character digital illustration", "max_candidates": 300},
+    {"query": "cartoon animal mascot illustration", "max_candidates": 300}
+  ]
+}

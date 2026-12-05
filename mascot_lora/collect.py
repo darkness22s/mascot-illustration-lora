@@ -19,7 +19,7 @@ from collections import Counter
 from pathlib import Path
 
 from .captions import build_caption
-from .commons import REQUEST_DELAY_S, category_pages, download_bytes, parse_page, search_pages
+from .commons import DOWNLOAD_DELAY_S, category_pages, download_bytes, parse_page, search_pages
 from .filters import is_excluded_subject, is_illustration
 from .images import content_id, process_image
 from .licenses import check_license
@@ -116,7 +116,7 @@ def collect_shard(
                 manifest.write(json.dumps(row, ensure_ascii=False) + "\n")
                 stats["kept"] += 1
                 # Be polite to Commons: pause between media downloads too.
-                time.sleep(REQUEST_DELAY_S)
+                time.sleep(DOWNLOAD_DELAY_S)
 
     (out_dir / "stats.json").write_text(json.dumps(dict(stats), indent=2, sort_keys=True), encoding="utf-8")
     return dict(stats)

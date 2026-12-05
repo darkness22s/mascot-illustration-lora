@@ -7,7 +7,7 @@ on:
       shards:
         description: "Number of parallel collection shards (matrix size, max 12)"
         required: false
-        default: "12"
+        default: "4"
       max_per_source:
         description: "Max Commons candidates per search query"
         required: false
@@ -54,7 +54,7 @@ jobs:
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, os
-          n = max(1, min(int(os.environ.get("SHARDS") or 12), 12))
+          n = max(1, min(int(os.environ.get("SHARDS") or 4), 12))
           print("matrix=" + json.dumps({"shard": list(range(n))}))
           PY
 
@@ -78,7 +78,7 @@ jobs:
 
       - name: Collect shard ${{ matrix.shard }}
         env:
-          NUM_SHARDS: ${{ inputs.shards || '12' }}
+          NUM_SHARDS: ${{ inputs.shards || '4' }}
           MAX_PER_SOURCE: ${{ inputs.max_per_source || '250' }}
           NO_SHARE_ALIKE: ${{ inputs.allow_share_alike == false && '1' || '0' }}
         run: |

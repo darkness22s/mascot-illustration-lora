@@ -4,440 +4,440 @@
     {
       "type": "category",
       "query": "Category:Mascots",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "type": "category",
       "query": "Category:Anthropomorphic animals",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon snail",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon whale",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon hedgehog",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon monkey",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon chicken",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon duck",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon horse",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon wolf",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon squirrel",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon panda",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon koala",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon raccoon",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon beaver",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon moose",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon dolphin",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon shark",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon crab",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon octopus",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon ladybug",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon butterfly",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon spider",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon ant",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon snowman",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon cactus character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon mushroom character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon carrot character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon robot mascot",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon alien character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon wizard character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon knight character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon pirate character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon astronaut character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon ninja character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon pumpkin character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon bat character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon unicorn",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon cow",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon sheep",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon goat",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon zombie character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon hamster",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon otter",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon seal",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon sloth",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon giraffe",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon hippo",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon crocodile",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon parrot",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon bunny",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon kitten",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing mascot",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing animal character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cute animal",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing chibi",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing kawaii",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing robot",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing monster",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing dinosaur",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cat",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing dog",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing bird",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing bear",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing fox",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing rabbit",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing owl",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing penguin",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing frog",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing pig",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing dragon",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing alien",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing ghost",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing fish",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing bee",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing tree character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing food character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing sun character",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing mouse",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing elephant",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing lion",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing turtle",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing snake",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing animal mascot",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing bird mascot",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon mouse",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon frog",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon robot",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon owl",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon penguin",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon elephant",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon lion",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon turtle",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon pig",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon dragon",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon bee",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon fish",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon cat",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon dog",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing cartoon bear",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "filetype:drawing vector character design",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "mascot character digital illustration",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "cute mascot digital art",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "chibi character digital illustration",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "cartoon animal mascot illustration",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "illustrated animal mascot digital painting",
-      "max_candidates": 600
+      "max_candidates": 1000
     },
     {
       "query": "cute animal digital illustration",
-      "max_candidates": 600
+      "max_candidates": 1000
     }
   ]
 }

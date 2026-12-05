@@ -16,6 +16,7 @@ USER_AGENT = "mascot-illustration-lora/0.1 (open-data dataset collector)"
 IIPROPS = "url|size|mime|mediatype|extmetadata"
 THUMB_WIDTH = 768
 REQUEST_DELAY_S = 0.5
+DOWNLOAD_DELAY_S = 2.0  # pause after each thumbnail download; keeps aggregate load modest
 MAX_RETRIES = 7
 
 _TAG_RE = re.compile(r"<[^>]+>")
